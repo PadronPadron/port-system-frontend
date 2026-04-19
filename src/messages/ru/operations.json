@@ -1,0 +1,37 @@
+{
+  "title": "Operaciones",
+  "listTitle": "Lista de operaciones",
+  "detailsTitle": "Detalles de la operación",
+  "fields": {
+    "bargeNumber": "Número de barcaza",
+    "bargeName": "Nombre de la barcaza",
+    "vesselType": "Tipo de embarcación",
+    "client": "Cliente",
+    "eta": "ETA",
+    "plannedStart": "Inicio planificado",
+    "plannedEnd": "Fin planificado",
+    "actualStart": "Inicio real",
+    "actualFinish": "Fin real",
+    "arrivedAt": "Llegó a las",
+    "note": "Nota",
+    "slot": "Franja",
+    "status": "Estado",
+    "cargoStatus": "Estado de carga",
+    "documentsStatus": "Estado de documentos",
+    "arrivalStatus": "Estado de llegada"
+  },
+  "actions": {
+    "markArrived": "Marcar llegada",
+    "start": "Iniciar",
+    "complete": "Completar",
+    "hold": "Poner en espera",
+    "assignSlot": "Asignar franja",
+    "unassignSlot": "Quitar franja"
+  },
+  "unnamedBarge": "Barcaza sin nombre",
+  "labels": {
+    "arrival": "Llegada",
+    "cargo": "Carga",
+    "docs": "Documentos"
+  }
+}

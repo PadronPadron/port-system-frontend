@@ -1,0 +1,8 @@
+{
+  "title": "Documentos",
+  "addDocument": "Agregar documento",
+  "documentType": "Tipo de documento",
+    "verified": "Verificados",
+  "missingRequired": "Faltan obligatorios",
+  "noDocuments": "Todavía no hay documentos"
+}

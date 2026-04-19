@@ -1,0 +1,8 @@
+{
+  "title": "Almacén",
+  "cargoType": "Tipo de carga",
+  "addCargoItem": "Agregar carga",
+  "noCargoItems": "Todavía no hay cargas",
+  "ready": "Listos",
+  "pending": "Pendientes"
+}

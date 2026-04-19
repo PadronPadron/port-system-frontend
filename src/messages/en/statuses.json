@@ -1,0 +1,34 @@
+{
+  "operation": {
+    "DRAFT": "Borrador",
+    "PLANNED": "Planificado",
+    "READY_FOR_QUEUE": "Listo para cola",
+    "IN_PROGRESS": "En progreso",
+    "COMPLETED": "Completado",
+    "ON_HOLD": "En espera"
+  },
+  "readiness": {
+    "PENDING": "Pendiente",
+    "READY": "Listo"
+  },
+  "arrival": {
+    "NOT_ARRIVED": "No llegó",
+    "ARRIVED": "Llegó"
+  },
+  "slot": {
+    "AVAILABLE": "Disponible",
+    "RESERVED": "Reservado",
+    "IN_USE": "En uso",
+    "COMPLETED": "Completado",
+    "BLOCKED": "Bloqueado"
+  },
+  "document": {
+    "PENDING": "Pendiente",
+    "VERIFIED": "Verificado",
+    "REJECTED": "Rechazado"
+  },
+  "cargo": {
+    "PENDING": "Pendiente",
+    "READY": "Listo"
+  }
+}

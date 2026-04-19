@@ -1,0 +1,19 @@
+{
+  "title": "Panel operativo",
+  "summary": "Resumen",
+  "groups": {
+    "awaitingArrival": "Esperando llegada",
+    "awaitingReadiness": "Esperando preparación",
+    "readyForQueue": "Listo para cola",
+    "inProgress": "En progreso",
+    "onHold": "En espera",
+    "completed": "Completado"
+  },
+  "alerts": {
+    "title": "Alertas",
+    "missingDocuments": "Faltan documentos",
+    "missingCargo": "Falta carga",
+    "slotAssignedButNotArrived": "Franja asignada pero la barcaza no llegó",
+    "overduePlannedStart": "Inicio planificado vencido"
+  }
+}
